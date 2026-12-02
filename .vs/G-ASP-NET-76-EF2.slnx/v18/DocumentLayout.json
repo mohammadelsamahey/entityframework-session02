@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\dbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\dbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\migrations\\20261127024512_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\migrations\\20261127024512_intial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\models\\organizerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\models\\organizerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\models\\badge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\models\\badge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\configrations\\badgeconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\configrations\\badgeconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\models\\homeadress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\models\\homeadress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\models\\attendee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\models\\attendee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\configrations\\eventconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\configrations\\eventconfigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\enums\\tierenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\enums\\tierenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|d:\\route\\assignements\\g-asp-net-76-ef2\\g-asp-net-76-ef2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92C57A66-6EDB-B4DF-5BEA-27C7429362D2}|G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2.csproj|solutionrelative:g-asp-net-76-ef2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Program.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Program.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Program.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAMwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T01:16:53.727Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\DbContext\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\DbContext\\AppDbContext.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\DbContext\\AppDbContext.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\DbContext\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T07:38:28.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20261127024512_Intial.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Migrations\\20261127024512_Intial.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Migrations\\20261127024512_Intial.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Migrations\\20261127024512_Intial.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Migrations\\20261127024512_Intial.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T02:45:12.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeAdress.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\HomeAdress.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Models\\HomeAdress.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\HomeAdress.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Models\\HomeAdress.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T02:15:53.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Attendee.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\Attendee.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Models\\Attendee.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\Attendee.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Models\\Attendee.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAywA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T02:05:25.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BadgeConfigration.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Configrations\\BadgeConfigration.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Configrations\\BadgeConfigration.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Configrations\\BadgeConfigration.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Configrations\\BadgeConfigration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T02:03:09.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EventConfigration.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Configrations\\EventConfigration.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Configrations\\EventConfigration.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Configrations\\EventConfigration.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Configrations\\EventConfigration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T02:00:31.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Event.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Models\\Event.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\Event.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Models\\Event.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAzwA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T07:57:01.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Badge.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\Badge.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Models\\Badge.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\Badge.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Models\\Badge.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T07:57:13.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrganizerProfile.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\OrganizerProfile.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Models\\OrganizerProfile.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Models\\OrganizerProfile.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Models\\OrganizerProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T07:56:47.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TierEnum.cs",
+              "DocumentMoniker": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Enums\\TierEnum.cs",
+              "RelativeDocumentMoniker": "G-ASP-NET-76-EF2\\Enums\\TierEnum.cs",
+              "ToolTip": "D:\\Route\\Assignements\\G-ASP-NET-76-EF2\\G-ASP-NET-76-EF2\\Enums\\TierEnum.cs",
+              "RelativeToolTip": "G-ASP-NET-76-EF2\\Enums\\TierEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T00:57:14.482Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
